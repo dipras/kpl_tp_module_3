@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("kpl_tp_module3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f5481c0997c0bab05bb4464ec0530d495e00887")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1482b2fdfa9efdd91f6a421f51c13680bde08f85")]
 [assembly: System.Reflection.AssemblyProductAttribute("kpl_tp_module3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("kpl_tp_module3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
